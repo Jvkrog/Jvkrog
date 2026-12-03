@@ -35,10 +35,11 @@ jvkrog@github:~$ _
 
 | | |
 |---|---|
-| **Role** | Fintech, backend, quant development and embedded |
-| **Based** | Hyderabad, India |
-| **Focus** | Trading execution, risk controls, backtesting, operator tooling, embedded |
-| **Experience** | QA engineering intern, Fincept (FinceptTerminal bug analysis) |
+| **Role** | Fintech, Backend & Embedded Systems Engineer |
+| **Education** | B.Tech in ECE · VNRVJIET, Hyderabad (2024–2028) |
+| **Focus** | Low-latency WebSocket execution, risk controls, backtesting, embedded firmware |
+| **Experience** | QA Engineering Intern, Fincept (FinceptTerminal bug analysis) |
+| **Milestones** | Published Indian Patent (`IN202641109639 A1`) · IIT Bombay Techfest 2026 Round 3 Qualifier (Robotics) |
 
 <div align="center">◇ ─────────── ◇</div>
 
@@ -46,7 +47,7 @@ jvkrog@github:~$ _
 
 | | |
 |---|---|
-| **Now** | Hardening TAlgo-X: backtest and live parity, hedge pairs, cost-aware backtests |
+| **Now** | Hardening TAlgo-X: backtest and live parity, multi-leg risk overlays, cost-aware backtests |
 | **Next** | A continuously running market-state scanner |
 | **Always** | Restart recovery, broker reconciliation, risk limits |
 
@@ -63,6 +64,7 @@ jvkrog@github:~$ _
 ![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=22c55e)
 ![PM2](https://img.shields.io/badge/PM2-0d1117?style=for-the-badge&logo=pm2&logoColor=22c55e)
 ![AWS](https://img.shields.io/badge/AWS%20EC2-0d1117?style=for-the-badge&logo=amazonaws&logoColor=22c55e)
+![WebSockets](https://img.shields.io/badge/WebSockets-0d1117?style=for-the-badge&logo=socketdotio&logoColor=22c55e)
 ![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=22c55e)
 ![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=22c55e)
 
@@ -76,7 +78,7 @@ jvkrog@github:~$ _
 Trading execution and research workstation on Zerodha Kite Connect. Per-instrument engines under PM2, SQLite journals with restart recovery and broker reconciliation, risk controls, a CLI toolbox, a web dashboard (live P&L, logs, order book, charts), Telegram alerts, and a backtester with live-vs-backtest parity tests.
 <br><sub>JavaScript · Node.js · SQLite · PM2 · AWS</sub>
 
-### [TAlgo-Ai](https://github.com/Jvkrog/TAlgo-Ai)
+### [TAlgo-AI](https://github.com/Jvkrog/TAlgo-Ai)
 AI-assisted trade-review dashboard. Parses engine logs, reconstructs sessions and individual trades, serves them through an Express API and sends structured trade context to Google Gemini for explainable post-trade review. A review workflow, not trading signals.
 <br><sub>JavaScript · Express · Gemini</sub>
 
@@ -92,9 +94,9 @@ Modular backtester for an ALMA trend-following strategy: slope-based market-stat
 Autonomous ESP32 rover: ESP32-CAM live video streaming plus an ESP32 controller for motor control, LiDAR obstacle detection and avoidance, with manual and autonomous driving modes from a browser dashboard over WiFi.
 <br><sub>C++ · ESP32</sub>
 
-### [SmartAssistiveBlindGlasses](https://github.com/Jvkrog/SmartAssistiveBlindGlasses)
-ESP32 assistive eyewear prototype for visually impaired users: obstacle proximity detection with vibration that strengthens as obstacles approach, predictive and confirmed fall detection from inertial sensing, and Telegram emergency alerts over WiFi.
-<br><sub>C++ · ESP32 · IMU</sub>
+### [SmartAssistiveBlindGlasses](https://github.com/Jvkrog/SmartAssistiveBlindGlasses) · `Patent IN202641109639 A1`
+Published Indian patent (Sep 2026) for wearable assistive eyewear: ESP32-driven LiDAR obstacle proximity sensing with graduated haptic feedback, MPU6050 inertial fall detection, and automated Telegram emergency telemetry.
+<br><sub>C++ · ESP32 · LiDAR · MPU6050 · Published Patent</sub>
 
 ---
 
