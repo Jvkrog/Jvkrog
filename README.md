@@ -117,7 +117,3 @@
   <img src="https://www.gitskins.com/api/section/heatmap?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="jvkrog contribution activity" />
 </picture>
 </p>
-
-<hr />
-
-<p align="center"><sub>jvkrog · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jvkrog">GitSkins</a></sub></p>
