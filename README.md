@@ -1,115 +1,85 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · jvkrog</sub></p>
-<h1>jvkrog</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+# Vamshi Krishna
 
-<p><a href="https://github.com/jvkrog">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/183921282?u=72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd&amp;v=4" width="180" alt="jvkrog GitHub avatar" />
-</td>
-</tr>
-</table>
+**Fintech · Quant Development · Backend Systems · Embedded**
+
+B.Tech ECE student at VNR VJIET, Hyderabad (graduating 2028). I build and operate a live algorithmic trading platform on AWS.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Jvkrog-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Jvkrog)
+[![Open to work](https://img.shields.io/badge/Open%20to-Internships%20%26%20Roles-22c55e?style=for-the-badge&labelColor=0d1117)](#-contact)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>1,182 contributions · 125 active days</p></td>
-</tr>
-</table>
+## About
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+- Running production trading systems on AWS since 2024: strategy engines, risk controls, order management, restart recovery.
+- I like systems where correctness matters: real money, real brokers, real failure modes.
+- Currently building a market-state scanner and tightening backtest/live parity.
 
-<h2>Proof at a glance</h2>
+## Featured project: TAlgo-X
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>12</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>1,182</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+A Node.js trading execution and research workstation on Zerodha Kite Connect.
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jvkrog"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="jvkrog GitHub proof metrics" />
-</picture></a>
-</p>
+| | |
+|---|---|
+| **Runtime** | Per-instrument engines under PM2, SQLite journals, restart recovery, broker reconciliation |
+| **Risk** | Daily-loss limits, stop-loss/target stores, entry gates, a separate risk observer |
+| **Tooling** | CLI toolbox, web dashboard (live P&L, logs, order book, charts), Telegram alerts |
+| **Research** | Backtester with MCX cost model and live-vs-backtest parity tests |
+| **Data** | Websocket ticks and candle pipelines for MCX/NSE |
 
-<h2>Selected work</h2>
+[Repository](https://github.com/Jvkrog/TAlgo-X) · [Website](https://jvkrog.github.io/TAlgo-X-Website/)
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&repos=jvkrog%2FTAlgo-X%2Cjvkrog%2FTAlgo-Ai%2Cjvkrog%2FTAlgo%2Cjvkrog%2FALMA-Backtester-Python&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&repos=jvkrog%2FTAlgo-X%2Cjvkrog%2FTAlgo-Ai%2Cjvkrog%2FTAlgo%2Cjvkrog%2FALMA-Backtester-Python&v=recruiter-projects-1&mode=dark" width="100%" alt="jvkrog selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/Jvkrog/TAlgo-X">TAlgo-X</a></h3>
-<p>Autonomous multi-instrument trading execution platform built around a single deterministic execution brain, context-driven runtime architecture, and u</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Jvkrog/TAlgo-X">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## More projects
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo-Ai">TAlgo-Ai</a></h3><p>TAlgo-AI — Trade Intelligence Platform</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo">TAlgo</a></h3><p>Rule-based trading engine evolved through v1–v11 to handle trends, transitions, and sideways markets.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/ALMA-Backtester-Python">ALMA-Backtester-Python</a></h3><p>Modular Python-based ALMA (Arnaud Legoux Moving Average) strategy backtester featuring slope-based signal classification, ATR-driven risk management,</p><p><sub>Python · ⭐ 1</sub></p></td>
-</tr>
-</table>
+| Project | What it is |
+|---|---|
+| **TAlgo-AI** | Turns structured trading logs into explainable trade insights: session reconstruction, trade grading, REST API and React dashboard |
+| **TAlgo** | Event-driven research environment for strategies before they go into TAlgo-X |
+| **ALMA Backtester** | Python framework for historical simulation, ATR risk modelling and regime analysis |
+| **ESP32-CAM Rover** | Live streaming and browser control |
+| **FireBot** | Fire detection with remote alerts |
+| **Smart Wrist Band** | MPU6050 fall detection with Telegram notifications |
 
-<h2>Technical toolkit</h2>
+## Tech stack
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="jvkrog technology stack" />
-</picture>
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=22c55e)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=22c55e)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=22c55e)
+![C/C++](https://img.shields.io/badge/C%2FC++-0d1117?style=flat-square&logo=cplusplus&logoColor=22c55e)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=22c55e)
+![AWS](https://img.shields.io/badge/AWS%20EC2-0d1117?style=flat-square&logo=amazonaws&logoColor=22c55e)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=22c55e)
+![PM2](https://img.shields.io/badge/PM2-0d1117?style=flat-square&logo=pm2&logoColor=22c55e)
+![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=22c55e)
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>91% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>2% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+## GitHub stats
 
-<h2>Consistency signal</h2>
+<div align="center">
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=jvkrog&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F183921282%3Fu%3D72f028fcf11ba266a896ec9e7f1e2a26bcd7c0bd%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="jvkrog contribution activity" />
-</picture>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jvkrog&show_icons=true&theme=github_dark&title_color=22c55e&icon_color=22c55e&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jvkrog&layout=compact&theme=github_dark&title_color=22c55e&hide_border=true" />
 
-<hr />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jvkrog&theme=github-dark&ring=22c55e&fire=22c55e&currStreakLabel=22c55e&hide_border=true" />
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/jvkrog">GitHub</a></td>
-</tr>
-</table>
+</div>
 
-<p align="center"><sub>jvkrog · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jvkrog">GitSkins</a></sub></p>
+## Experience
+
+- **QA Engineering intern, Fincept**: bug analysis on FinceptTerminal.
+
+## Approach
+
+**Observe → Decide → Act.** Systems that are deterministic, explainable, failure-aware and operationally simple.
+
+## Contact
+
+- GitHub: [@Jvkrog](https://github.com/Jvkrog)
+- Portfolio: *add link*
+- LinkedIn / email: *add links*
+
+---
+<sub>TAlgo and TAlgo-X are research and educational projects. Live credentials, proprietary configurations and sensitive operational data are excluded.</sub>
