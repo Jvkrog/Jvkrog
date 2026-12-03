@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>AN EDITORIAL PROFILE · JVKROG</sub>
+<sub>PROFILE · JVKROG</sub>
 
 **Vamshi Krishna** · I build and run a live algorithmic trading platform on AWS.
 
