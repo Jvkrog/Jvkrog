@@ -5,9 +5,9 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · jvkrog</sub></p>
 <h1>jvkrog</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<h2>Fintech &amp; backend engineer · quant developer</h2>
+<p>Building and running a live algorithmic trading platform on AWS. B.Tech ECE at VNR VJIET, Hyderabad (2028).</p>
+<p><strong>● Live trading systems since 2024</strong></p>
 
 <p><a href="https://github.com/jvkrog">GitHub</a></p>
 </td>
@@ -22,13 +22,13 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · Python</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Fintech, backend and quant development · Node.js · Python · embedded</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>12 repositories · 1 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>1,182 contributions · 125 active days</p></td>
 </tr>
 </table>
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+<p><sub>Trading execution, risk controls, backtesting and operator tooling, built for real money and real failure modes.</sub></p>
 
 <h2>Proof at a glance</h2>
 
@@ -60,18 +60,33 @@
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/Jvkrog/TAlgo-X">TAlgo-X</a></h3>
-<p>Autonomous multi-instrument trading execution platform built around a single deterministic execution brain, context-driven runtime architecture, and u</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/Jvkrog/TAlgo-X">Read the repository →</a></p>
+<p>Trading execution and research workstation on Zerodha Kite Connect. Per-instrument engines under PM2, SQLite journals with restart recovery and broker reconciliation, risk controls, a CLI toolbox, a web dashboard (live P&amp;L, logs, order book, charts), Telegram alerts and a backtester with live-vs-backtest parity tests.</p>
+<p><sub>JavaScript · Node.js · SQLite · PM2 · AWS</sub></p>
+<p><a href="https://github.com/Jvkrog/TAlgo-X">Read the repository →</a> · <a href="https://jvkrog.github.io/TAlgo-X-Website/">Website →</a></p>
 </td>
 </tr>
 </table>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo-Ai">TAlgo-Ai</a></h3><p>TAlgo-AI — Trade Intelligence Platform</p><p><sub>HTML · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo">TAlgo</a></h3><p>Rule-based trading engine evolved through v1–v11 to handle trends, transitions, and sideways markets.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Jvkrog/ALMA-Backtester-Python">ALMA-Backtester-Python</a></h3><p>Modular Python-based ALMA (Arnaud Legoux Moving Average) strategy backtester featuring slope-based signal classification, ATR-driven risk management,</p><p><sub>Python · ⭐ 1</sub></p></td>
+<td width="22%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo-Ai">TAlgo-Ai</a></h3><sub>JavaScript · Express · Gemini</sub></td>
+<td valign="top">AI-assisted trade-review dashboard. Parses engine logs, reconstructs sessions and individual trades, serves them through an Express API and sends structured trade context to Google Gemini for explainable post-trade review. Review workflow, not trading signals.</td>
+</tr>
+<tr>
+<td width="22%" valign="top"><h3><a href="https://github.com/Jvkrog/TAlgo">TAlgo</a></h3><sub>JavaScript · event-driven</sub></td>
+<td valign="top">Event-driven real-time trading engine (v1 to v11) built around a permanent adaptive framework: strategies can be replaced without touching execution. Handles trends, transitions and sideways markets.</td>
+</tr>
+<tr>
+<td width="22%" valign="top"><h3><a href="https://github.com/Jvkrog/ALMA-Backtester-Python">ALMA-Backtester-Python</a></h3><sub>Python · ATR · backtesting</sub></td>
+<td valign="top">Modular backtester for an ALMA trend-following strategy: slope-based market-state colours, confirmed signals, ATR risk management, trade simulation, performance statistics and charts.</td>
+</tr>
+<tr>
+<td width="22%" valign="top"><h3><a href="https://github.com/Jvkrog/Autonomous-Rover">Autonomous-Rover</a></h3><sub>C++ · ESP32</sub></td>
+<td valign="top">Autonomous ESP32 rover: ESP32-CAM live video streaming plus an ESP32 controller for motor control, LiDAR obstacle detection and avoidance, with manual and autonomous driving modes from a browser dashboard over WiFi.</td>
+</tr>
+<tr>
+<td width="22%" valign="top"><h3><a href="https://github.com/Jvkrog/SmartAssistiveBlindGlasses">SmartAssistiveBlindGlasses</a></h3><sub>C++ · ESP32 · IMU</sub></td>
+<td valign="top">ESP32 assistive eyewear prototype for visually impaired users: obstacle proximity detection with vibration that strengthens as obstacles approach, predictive and confirmed fall detection from inertial sensing, and Telegram emergency alerts over WiFi.</td>
 </tr>
 </table>
 
@@ -104,12 +119,5 @@
 </p>
 
 <hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/jvkrog">GitHub</a></td>
-</tr>
-</table>
 
 <p align="center"><sub>jvkrog · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jvkrog">GitSkins</a></sub></p>
