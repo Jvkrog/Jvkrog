@@ -4,9 +4,9 @@
 
 # Vamshi Krishna
 
-**Fintech & backend engineer · quant developer**
+**Fintech, backend, quant & embedded engineer**
 
-I build and run a live algorithmic trading platform on AWS. B.Tech ECE at VNR VJIET, Hyderabad (2028).
+I build and run a live algorithmic trading platform on AWS.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jvkrog-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Jvkrog)
 ![Live since](https://img.shields.io/badge/Live%20trading%20systems-since%202024-22c55e?style=for-the-badge&labelColor=0d1117)
@@ -21,7 +21,7 @@ I build and run a live algorithmic trading platform on AWS. B.Tech ECE at VNR VJ
 
 | | |
 |---|---|
-| **Role** | Fintech, backend and quant development |
+| **Role** | Fintech, backend, quant development and embedded |
 | **Based** | Hyderabad, India |
 | **Focus** | Trading execution, risk controls, backtesting, operator tooling, embedded |
 | **Experience** | QA engineering intern, Fincept (FinceptTerminal bug analysis) |
@@ -41,10 +41,18 @@ I build and run a live algorithmic trading platform on AWS. B.Tech ECE at VNR VJ
 ## Production palette
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jvkrog&layout=compact&theme=github_dark&title_color=22c55e&hide_border=true&bg_color=0d1117" alt="Top languages" />
-</p>
 
-<p align="center"><sub>Node.js · JavaScript · Python · C++ · SQLite · PM2 · AWS EC2 · Linux · ESP32</sub></p>
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=22c55e)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=22c55e)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=22c55e)
+![C++](https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=22c55e)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=22c55e)
+![PM2](https://img.shields.io/badge/PM2-0d1117?style=for-the-badge&logo=pm2&logoColor=22c55e)
+![AWS](https://img.shields.io/badge/AWS%20EC2-0d1117?style=for-the-badge&logo=amazonaws&logoColor=22c55e)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=22c55e)
+![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=22c55e)
+
+</p>
 
 <div align="center">◇ ─────────── ◇</div>
 
@@ -74,16 +82,6 @@ Autonomous ESP32 rover: ESP32-CAM live video streaming plus an ESP32 controller 
 ESP32 assistive eyewear prototype for visually impaired users: obstacle proximity detection with vibration that strengthens as obstacles approach, predictive and confirmed fall detection from inertial sensing, and Telegram emergency alerts over WiFi.
 <br><sub>C++ · ESP32 · IMU</sub>
 
-<div align="center">◇ ─────────── ◇</div>
-
-## Contribution trail
-
-<p align="center">
-<img src="https://ghchart.rshah.org/22c55e/Jvkrog" alt="Contribution graph" width="95%" />
-</p>
-
-<p align="center">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Jvkrog&show_icons=true&theme=github_dark&title_color=22c55e&icon_color=22c55e&hide_border=true&bg_color=0d1117" alt="GitHub stats" />
-</p>
+---
 
 <sub>TAlgo and TAlgo-X are research and educational projects. Live credentials, proprietary configurations and sensitive operational data are excluded.</sub>
