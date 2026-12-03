@@ -2,11 +2,25 @@
 
 <sub>AN EDITORIAL PROFILE · JVKROG</sub>
 
-# Vamshi Krishna
+**Vamshi Krishna** · I build and run a live algorithmic trading platform on AWS.
 
-**Fintech, backend, quant & embedded engineer**
+</div>
 
-I build and run a live algorithmic trading platform on AWS.
+```console
+jvkrog@github:~$ ./whoami.sh --name
+       _       __
+      (_)   __/ /___________  ____ _
+     / / | / / //_/ ___/ __ \/ __ `/
+    / /| |/ / ,< / /  / /_/ / /_/ /
+ __/ / |___/_/|_/_/   \____/\__, /
+/___/                      /____/
+
+jvkrog@github:~$ cat role.txt
+Fintech, backend, quant & embedded engineer
+jvkrog@github:~$ _
+```
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Jvkrog-22c55e?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/Jvkrog)
 ![Live since](https://img.shields.io/badge/Live%20trading%20systems-since%202024-22c55e?style=for-the-badge&labelColor=0d1117)
