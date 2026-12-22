@@ -73,8 +73,8 @@ jvkrog@github:~$ _
 
 ## Featured reel
 
-### [TAlgo-X](https://github.com/Jvkrog/TAlgo-X) · [website](https://jvkrog.github.io/TAlgo-X-Website/)
-Trading execution and research workstation on Zerodha Kite Connect. Per-instrument engines under PM2, SQLite journals with restart recovery and broker reconciliation, risk controls, a CLI toolbox, a web dashboard (live P&L, logs, order book, charts), Telegram alerts, and a backtester with live-vs-backtest parity tests.
+### [TAlgo-X-Executable](https://github.com/Jvkrog/TAlgo-X-Executable) · [website](https://jvkrog.github.io/TAlgo-X-Website/)
+Trading execution and research workstation on Zerodha Kite Connect. Per-instrument engines under PM2, SQLite journals with restart recovery and broker reconciliation, risk controls, a CLI toolbox, a web dashboard (live P&L, logs, order book, charts), Telegram alerts, and a backtester with live-vs-backtest parity tests. This is the public compiled distribution — the webdash and three live engines ship as standalone binaries via GitHub Releases, the rest as regular source; the full all-source `TAlgo-X` repository is private.
 <br><sub>JavaScript · Node.js · SQLite · PM2 · AWS</sub>
 
 ### [TAlgo-AI](https://github.com/Jvkrog/TAlgo-Ai)
