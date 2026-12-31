@@ -78,8 +78,7 @@ Trading execution and research workstation on Zerodha Kite Connect. Per-instrume
 <br><sub>JavaScript · Node.js · SQLite · PM2 · AWS</sub>
 
 
-
-https://github.com/user-attachments/assets/b7839987-27b3-41c8-9738-ff9714fd4971
+https://github.com/user-attachments/assets/b5164a6a-d841-4f52-b4cd-a90c9e86444a
 
 
 
